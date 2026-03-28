@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    scroll-behavior: smooth;
+}
+
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, .6), rgba(0, 0, 0, .6)), url('https://images.unsplash.com/photo-1509440159596-0249088772ff') center/cover no-repeat;
+    height: 100vh;
+    color: white;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.section-title {
+    margin: 70px 0 30px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.card {
+    transition: .3s
+}
+
+.card:hover {
+    transform: translateY(-10px)
+}
+
+.offer {
+    background: #fff3cd;
+    padding: 40px;
+    text-align: center
+}
+
+.team img {
+    border-radius: 50%
+}
+
+.flavour-card {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    transition: .3s;
+    height: 100%;
+    display: flex;
+    flex-direction: column
+}
+
+.flavour-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px
+}
+
+.flavour-card:hover {
+    background: #ffe5b4
+}
+
+footer {
+    background: #000;
+    color: white;
+    padding: 40px 0
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    margin: 5px 0
+}
